@@ -1,0 +1,224 @@
+/* Authentication Forms Styling */
+/* Used for login.php, register.php, reset_request.php, reset_password.php, admin-login.php */
+
+/* Form Container Styling */
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 0;
+}
+
+.auth-card {
+    width: 90%;
+    max-width: 800px;
+    min-width: 400px;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.95);
+}
+
+/* Customer Forms (Login, Register, Reset) */
+.auth-card.customer .card-header {
+    background: linear-gradient(135deg, #00509d 0%, #007bff 100%);
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;
+    padding: 2rem;
+    border-radius: 15px 15px 0 0;
+    border: none;
+    text-align: center;
+}
+
+/* Admin Forms */
+.auth-card.admin .card-header {
+    background: linear-gradient(135deg, #dc3545 0%, #fd7e14 100%);
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;
+    padding: 2rem;
+    border-radius: 15px 15px 0 0;
+    border: none;
+    text-align: center;
+}
+
+.auth-card .card-body {
+    padding: 3rem;
+}
+
+/* Form Controls */
+.auth-form .form-control-lg {
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+    transition: all 0.3s ease;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+}
+
+.auth-form .form-control-lg:focus {
+    border-color: #00509d;
+    box-shadow: 0 0 0 0.2rem rgba(0, 80, 157, 0.25);
+    outline: none;
+}
+
+.auth-form .form-label {
+    color: #495057;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Button Styling */
+.auth-btn {
+    background-color: #00509d;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 15px 40px;
+    border-radius: 8px;
+    border: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.auth-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    background-color: #003d7a;
+}
+
+.auth-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(0, 80, 157, 0.25);
+}
+
+/* Admin Button Styling */
+.auth-btn.admin {
+    background: linear-gradient(135deg, #dc3545 0%, #fd7e14 100%);
+}
+
+.auth-btn.admin:hover {
+    background: linear-gradient(135deg, #c82333 0%, #e55a00 100%);
+}
+
+/* Form Groups */
+.auth-form .mb-4 {
+    margin-bottom: 1.5rem !important;
+}
+
+.auth-form .mt-5 {
+    margin-top: 3rem !important;
+}
+
+/* Links */
+.auth-link {
+    color: #00509d;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.auth-link:hover {
+    color: #003d7a;
+    text-decoration: none;
+}
+
+.auth-link.admin {
+    color: #dc3545;
+}
+
+.auth-link.admin:hover {
+    color: #c82333;
+}
+
+/* Helper Text */
+.auth-form .form-text {
+    font-size: 0.875rem;
+    color: #6c757d;
+    margin-top: 0.5rem;
+}
+
+.auth-form .form-text i {
+    margin-right: 0.25rem;
+}
+
+/* Input Groups (for password visibility toggles) */
+.auth-form .input-group-text {
+    background-color: #f8f9fa;
+    border: 2px solid #e9ecef;
+    border-left: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.auth-form .input-group-text:hover {
+    background-color: #e9ecef;
+}
+
+.auth-form .input-group .form-control {
+    border-right: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .auth-card {
+        width: 95%;
+        min-width: 300px;
+    }
+    
+    .auth-card .card-body {
+        padding: 2rem 1.5rem;
+    }
+    
+    .auth-btn {
+        font-size: 16px;
+        padding: 12px 30px;
+    }
+}
+
+/* Animation for form elements */
+.auth-form .form-control-lg,
+.auth-form .auth-btn {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Loading state for buttons */
+.auth-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Success/Error message styling */
+.auth-message {
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: none;
+}
+
+.auth-message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.auth-message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+} 

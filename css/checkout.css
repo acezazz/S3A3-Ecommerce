@@ -1,0 +1,135 @@
+/* Global Container Styling */
+.container {
+    max-width: 900px;
+    margin: 50px;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Text Color Scheme */
+h1, h2, h4 {
+    color: #333;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+h4 {
+    font-size: 1.2rem;
+}
+
+/* Button Style */
+button[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+/* Form Fields */
+input.form-control, textarea.form-control {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+textarea.form-control {
+    height: 120px;
+}
+
+/* Alert Style */
+.alert-danger {
+    background-color: #e74c3c;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* Order Summary Styling */
+.order-summary {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.order-summary h2 {
+    font-size: 1.5rem;
+}
+
+.order-item {
+    font-size: 1.1rem;
+}
+
+.order-total {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color:#00509d;
+}
+
+/* Payment Method & Address Styling */
+.form-check-label {
+    font-size: 1.1rem;
+}
+
+.form-check-input {
+    margin-right: 10px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+button[type="submit"] {
+    background-color: #00509d;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-align: center;
+    display: inline-block;
+    font-weight: bold;
+}
+
+button[type="submit"]:hover {
+    background-color: #ffd60a;
+    transform: translateY(-2px);
+}
+
+button[type="submit"]:focus {
+    outline: none;
+}
+

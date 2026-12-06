@@ -1,0 +1,10 @@
+ID,"Customer Name","Total Amount (PHP)",Status,"Payment Method",Date,"# Items"
+19,Mywin,"31,500.00",Pending,cash,2025-07-09,42
+18,"John Michael Delola","689,700.00",Shipped,cash,2025-07-09,1254
+17,"John Michael Delola","6,250.00",Processing,cash,2025-07-09,5
+16,"John Michael Delola","3,750.00",Shipped,cash,2025-07-09,5
+15,1d12d1,"12,500.00",Pending,cash,2025-07-09,10
+14,"Test Shirt","1,500.00",Pending,cash,2025-07-09,10
+13,"Test ",150.00,Pending,cash,2025-07-09,1
+12,"Test 1 ",625.00,Pending,cash,2025-07-09,3
+10,"Ace Randyll",705.00,Delivered,cash,2024-12-06,1

@@ -1,0 +1,200 @@
+/*-----HEADER------*/
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #00509d;
+}
+
+.navbar-brand {
+    color: #fff !important;
+    font-weight: bold;
+    font-size: 24px;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    color: #ffd60a !important;
+    text-decoration: none;
+    transform: scale(1.05);
+}
+
+.nav-item .nav-link {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 800;
+    transition: transform 0.3s ease;
+}
+
+.nav-item .nav-link:hover {
+    color: #ffd60a;
+    transform: scale(0.3s);
+}
+
+/* Fix logout button alignment */
+.navbar .nav-item form {
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.navbar .nav-item form .btn-link {
+    color: #fff !important;
+    font-size: 18px;
+    font-weight: 800;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    transition: transform 0.3s ease;
+    border: none;
+    background: none;
+}
+
+.navbar .nav-item form .btn-link:hover {
+    color: #ffd60a !important;
+    transform: scale(1.05);
+    text-decoration: none;
+}
+
+/* Style logout button to match nav links */
+.navbar .nav-item form .btn-link.nav-link {
+    color: #fff !important;
+    font-size: 18px;
+    font-weight: 800;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    transition: transform 0.3s ease;
+    border: none;
+    background: none;
+    box-shadow: none;
+}
+
+.navbar .nav-item form .btn-link.nav-link:hover {
+    color: #ffd60a !important;
+    transform: scale(1.05);
+    text-decoration: none;
+    background: none;
+    border: none;
+    box-shadow: none;
+}
+
+/*------FOOTER---------*/
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+ul.list-inline .list-inline-item a {
+    display: inline-block;
+    background-color: #00509d;
+    border-radius: 50%;
+    padding: 10px;
+    margin: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+ul.list-inline .list-inline-item a:hover {
+    background-color: #00509d;
+    transform: scale(1.1);
+}
+
+footer a {
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #003366;
+}
+
+footer {
+    background-color: #00509d;
+}
+
+footer .col-md-3 p {
+    color: #ddd;
+}
+
+footer i {
+    color: white;
+    font-size: 20px;
+}
+
+footer i:hover {
+    color: #f1c40f;
+}
+
+footer .col-md-3 h5,
+footer .col-md-2 h5,
+footer .col-md-2 h5,
+footer .col-md-3 h5 {
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+footer .col-md-3 p,
+footer .col-md-2 p,
+footer .col-md-3 p {
+    color: #bbb;
+    font-size: 14px;
+}
+
+/* General link styling */
+a {
+    text-decoration: none;
+}
+
+/*-----INDEX CSS--------*/
+
+.btn-primary {
+    background-color: #00509d;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 12px 30px;
+    border-radius: 5px;
+    border: none;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #f1c40f;
+    transform: scale(1.05);
+}
+
+.btn-primary:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 80, 157, 0.5);
+}
+
+.hero {
+    background: #f5f5f5;
+}
+
+.text-primary {
+    color: #00509d !important;
+}
+
+/* -----SECTION STYLING----- */
+.hero {
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background-color: #f8f9fa;
+}
+
+.hero h1 {
+    color: #00509d;
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.hero h5 {
+    color: #333;
+    font-size: 1.25rem;
+    font-weight: 400;
+}
+
+.container {
+    max-width: 1140px;
+}

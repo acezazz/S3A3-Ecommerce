@@ -1,0 +1,4 @@
+ID,customer_name,total_amount,status,payment_method,created_at
+2,3,507.00,Delivered,"2024-12-06 00:50:39","Rahjiv Fabula",cash,"Paliparan 3 Homes","uploads/Under Stairs Storage _ Home.jpg"
+3,4,962.00,Pending,"2024-12-06 01:02:35","Ace Sabando",gcash,"Blk 5 Lot 10",
+4,4,705.00,Processing,"2024-12-06 01:08:21","Ace Sabando",gcash,"Blk 5 Lot 10",

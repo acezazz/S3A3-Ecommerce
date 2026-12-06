@@ -1,0 +1,6 @@
+vendor/
+admin/reportGEN/vendor/
+uploads/
+.env*
+desktop.ini
+.DS_Store
